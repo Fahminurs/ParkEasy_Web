@@ -1,0 +1,18 @@
+DO $$
+BEGIN
+  IF NOT EXISTS (
+    SELECT 1
+    FROM information_schema.columns
+    WHERE table_schema = 'public'
+      AND table_name = 'users'
+      AND column_name = 'role'
+  ) THEN
+    ALTER TABLE public.users
+      ADD COLUMN role TEXT NOT NULL DEFAULT 'USER'
+      CHECK (role IN ('ADMIN', 'OPERATOR', 'USER'));
+  END IF;
+END $$;
+
+UPDATE public.users
+SET role = 'USER'
+WHERE role IS NULL;

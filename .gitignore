@@ -1,0 +1,65 @@
+# ========================
+# Node.js / Front-End
+# ========================
+node_modules/
+dist/
+dev-dist/
+build/
+*.local
+.env
+.env.*
+!.env*.example
+
+# ========================
+# Go / Back-End
+# ========================
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+tmp/
+tmp_backend*
+__debug_bin*
+
+# ========================
+# Log files
+# ========================
+*.log
+hs_err_*.log
+replay_*.log
+debug.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.cursor/
+
+# ========================
+# OS generated files
+# ========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ========================
+# Project specific excludes
+# ========================
+Simulasi/
+Foto_Parkir_Deteksi/
+Data Mapping Park Easy
+PROPOSAL_LENGKAP.md
+Penjelasan Park Easy Web.md
+.claude/
+.mcp.json
