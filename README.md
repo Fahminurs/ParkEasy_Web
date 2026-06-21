@@ -285,7 +285,7 @@ PORT=8080
 Jalankan server:
 
 ```bash
-go run main.go
+air
 ```
 
 > 🔧 Back-End akan berjalan di `http://localhost:8080`
